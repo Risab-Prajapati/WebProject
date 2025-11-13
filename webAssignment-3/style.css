@@ -1,0 +1,287 @@
+/* === Cosmic & Nebula Colors === */
+:root {
+    --cosmic-100: #f0e6ff;
+    --cosmic-200: #d9b3ff;
+    --cosmic-300: #c280ff;
+    --cosmic-400: #ab4dff;
+    --cosmic-500: #8a2be2;
+    --cosmic-600: #6a1b9a;
+    --cosmic-700: #4a0d52;
+    --cosmic-800: #2a0030;
+    --cosmic-900: #0a0010;
+
+    --nebula-100: #e6f7ff;
+    --nebula-200: #b3e0ff;
+    --nebula-300: #80c9ff;
+    --nebula-400: #4db2ff;
+    --nebula-500: #1a9bff;
+    --nebula-600: #0077cc;
+    --nebula-700: #005599;
+    --nebula-800: #003366;
+}
+
+
+body {
+    background-color: var(--cosmic-900);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* === Navigation === */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: var(--cosmic-800);
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+.nav-link:hover {
+    color: var(--nebula-300);
+}
+
+/* === Hero Section === */
+.hero-section {
+    position: relative;
+    padding: 6rem 2rem;
+    background: linear-gradient(to right, var(--cosmic-600), var(--cosmic-500));
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0.2;
+    background: linear-gradient(to right, var(--cosmic-600), var(--cosmic-500));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: var(--cosmic-200);
+}
+
+.btn {
+    background-color: var(--nebula-500);
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 999px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* === Product Section === */
+.product-section {
+    background-color: var(--cosmic-800);
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.product-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background-color: rgba(74, 13, 82, 0.5);
+    border: 1px solid rgba(106, 27, 154, 0.3);
+    border-radius: 1rem;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    padding: 0.25rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    color: white;
+}
+
+.badge.new {
+    background-color: var(--nebula-500);
+}
+
+.badge.sale {
+    background-color: #f43f5e;
+}
+
+.rating {
+    color: gold;
+    margin: 0.5rem 0;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.line-through {
+    text-decoration: line-through;
+    font-size: 0.875rem;
+    color: var(--cosmic-400);
+    margin-left: 0.5rem;
+}
+
+.btn-cart {
+    background-color: var(--nebula-500);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* === Registration Form === */
+.register-section {
+    background-color: var(--cosmic-800);
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background-color: var(--cosmic-900);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--cosmic-700);
+    background-color: var(--cosmic-800);
+    color: white;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--cosmic-500);
+}
+
+form button {
+    background-color: var(--nebula-500);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* === About & Contact === */
+#about,
+#contact {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+#about {
+    background-color: var(--cosmic-800);
+}
+
+#contact {
+    background-color: var(--cosmic-900);
+}
+
+/* === Dashboard Section === */
+#dashboard h2 {
+    margin-bottom: 2rem;
+}
+
+.dashboard-box {
+    background-color: var(--cosmic-900);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--cosmic-700);
+    color: white;
+}
+
+.dashboard-box h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--nebula-300);
+}
+
+.dashboard-box ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.dashboard-box p {
+    margin-bottom: 0.5rem;
+}
+
+/* === Remove Hover Effects === */
+a:hover,
+button:hover,
+.product-card:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    border-color: inherit !important;
+}

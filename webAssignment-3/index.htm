@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopSphere - Your Cosmic Marketplace</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<body class="bg-cosmic-900 text-white min-h-screen">
+
+    <!-- Navigation Menu -->
+    <header class="bg-cosmic-800 text-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">ShopSphere</h1>
+            <nav>
+                <ul class="flex space-x-6 text-lg font-medium">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#products" class="nav-link">Product Items</a></li>
+                    <li><a href="#contact" class="nav-link">Contact Us</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Discover Cosmic Treasures</h1>
+                <p>Explore our galaxy of premium products with stellar deals</p>
+                <a href="#products" class="btn">Explore Products</a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="products" class="product-section">
+            <h2>Featured Cosmic Products</h2>
+            <div class="product-grid">
+                <!-- Product Cards -->
+                <div class="product-card">
+                    <img src="headphone.webp" alt="Quantum Headphones" />
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3>Quantum Headphones</h3>
+                            <span class="badge new">NEW</span>
+                        </div>
+                        <div class="rating">★★★★★ <span>(42)</span></div>
+                        <div class="product-footer">
+                            <span class="price">$199</span>
+                            <button class="btn-cart"><i data-feather="shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="watch.webp" alt="Galaxy Smartwatch" />
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3>Galaxy Smartwatch</h3>
+                            <span class="badge sale">SALE</span>
+                        </div>
+                        <div class="rating">★★★★☆ <span>(36)</span></div>
+                        <div class="product-footer">
+                            <span class="price">$199 <small class="line-through">$249</small></span>
+                            <button class="btn-cart"><i data-feather="shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="keyboard.webp" alt="Stellar Keyboard" />
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3>Stellar Keyboard</h3>
+                        </div>
+                        <div class="rating">★★★★★ <span>(58)</span></div>
+                        <div class="product-footer">
+                            <span class="price">$149</span>
+                            <button class="btn-cart"><i data-feather="shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="drone.webp " alt="Nebula Drone" />
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3>Nebula Drone</h3>
+                            <span class="badge new">NEW</span>
+                        </div>
+                        <div class="rating">★★★★☆ <span>(27)</span></div>
+                        <div class="product-footer">
+                            <span class="price">$299</span>
+                            <button class="btn-cart"><i data-feather="shopping-cart"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="register" class="register-section">
+            <h2>Register for Cosmic Deals</h2>
+            <form id="registrationForm">
+                <label for="name">Username</label>
+                <input type="text" id="name" name="name" required />
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" minlength="6" required />
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required />
+
+                <button type="submit">Register</button>
+            </form>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="bg-cosmic-800 py-20 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold mb-4">About Us</h2>
+                <p class="text-cosmic-200 text-lg max-w-2xl mx-auto">
+                    ShopSphere is your cosmic marketplace for futuristic gadgets and stellar deals. We aim to deliver
+                    high-quality tech products that elevate your lifestyle.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="bg-cosmic-900 py-20 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
+                <p class="text-cosmic-200 text-lg mb-6">Have questions or feedback? Reach out to us anytime!</p>
+                <form class="max-w-md mx-auto">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="bg-cosmic-800 py-20 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold mb-8">Your Cosmic Dashboard</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                    <div class="dashboard-box">
+                        <h3>🛒 Orders List</h3>
+                        <ul>
+                            <li>Quantum Headphones - Delivered</li>
+                            <li>Galaxy Smartwatch - In Transit</li>
+                            <li>Stellar Keyboard - Processing</li>
+                        </ul>
+                    </div>
+                    <div class="dashboard-box">
+                        <h3>💫 Wishlist</h3>
+                        <ul>
+                            <li>Nebula Drone</li>
+                            <li>Cosmic VR Headset</li>
+                            <li>Astro Speaker</li>
+                        </ul>
+                    </div>
+                    <div class="dashboard-box">
+                        <h3>📝 Comments & Reviews</h3>
+                        <ul>
+                            <li>"Amazing sound quality!" – Quantum Headphones</li>
+                            <li>"Stylish and smart." – Galaxy Smartwatch</li>
+                            <li>"Typing feels stellar!" – Stellar Keyboard</li>
+                        </ul>
+                    </div>
+                    <div class="dashboard-box">
+                        <h3>📞 Customer Care</h3>
+                        <p>Need help? Reach us at <strong>support@shopsphere.com</strong> or call
+                            <strong>1800-COSMIC</strong>
+                        </p>
+                    </div>
+                    <div class="dashboard-box">
+                        <h3>🚨 Reporting Options</h3>
+                        <p>Report issues with orders, payments, or product quality using our <a href="#contact"
+                                class="text-nebula-300 underline">Contact Form</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
